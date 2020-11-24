@@ -14,6 +14,14 @@ $ git clone https://github.com/sabia-group/gensec.git
 ```
 We recommend to install dependensies with use of anaconda environments.
 
+
+Numpy
+ASE
+networkx
+
+If you want to use gensec as a python library add it to PYTHONPATH and then
+import gensec
+
 ## Manual
 For performing of the structure search the parameters.json file is required where
 all the settings are specified.
@@ -135,10 +143,3 @@ relaxation.py - routines for performing of the geometry optimizations via ASE.
 blacklist.py - routines for keeping history of already calculated structures.
 
 
-
-Numpy
-ASE
-networkx
-
-If you want to use gensec as a python library add it to PYTHONPATH and then
-import gensec
